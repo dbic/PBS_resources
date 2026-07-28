@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="images/dbic-logo-green-t.png" />
+  <link rel="icon" href="images/dartmouth-d.png" />
 </head>
 <body>
 
@@ -17,33 +17,33 @@
   <header class="site-header" data-theme="solid" data-header>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Home">
-        <img src="images/dbic-logo-green-t.png" alt="Dartmouth Brain Imaging Center" />
+        <img class="brand-dpine" src="images/dartmouth-d.png" alt="Dartmouth" />
         <span class="brand-text">Shared Resources</span>
       </a>
       <button class="nav-toggle" data-nav-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="nav" data-nav aria-label="Primary">
         <a class="nav-link" href="index.html">Home</a>
         <a class="nav-link" href="mri.html">fMRI</a>
-        <a class="nav-link" href="pipeline.html">Pipeline</a>
-        <a class="nav-link" href="computing.html">Computing</a>
         <a class="nav-link" href="fnirs.html">fNIRS</a>
         <a class="nav-link" href="eeg.html">EEG</a>
         <a class="nav-link" href="vr.html">VR</a>
         <a class="nav-link active" href="neurostim.html">Neurostim</a>
-        <a class="nav-link" href="pain.html">Pain</a>
+        <a class="nav-link" href="psychophys.html">Psychophys</a>
+        <a class="nav-link" href="con.html">Open Neuro</a>
+        <a class="nav-link" href="computing.html">Computing</a>
       </nav>
     </div>
   </header>
 
   <!-- ============ PAGE HERO ============ -->
   <section class="page-hero has-photo">
-    <img class="photo-bg" src="images/neurostim-tms.jpg" alt="" aria-hidden="true" />
+    <img class="photo-bg" src="images/neurostim-tms-session.jpg" alt="" aria-hidden="true" />
     <div class="photo-bg-overlay" aria-hidden="true"></div>
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Neurostimulation</nav>
       <span class="kicker">Non-invasive Brain Stimulation</span>
       <h1>The Neurostimulation Lab</h1>
-      <p class="lede">A shared facility for causal brain research — pairing MRI-guided transcranial magnetic stimulation, MRI-compatible transcranial electrical stimulation, and steerable temporal-interference stimulation for deep-brain targeting without implants.</p>
+      <p class="lede">A shared facility for non-invasive brain stimulation in research on brain–behavior relationships — pairing MRI-guided transcranial magnetic stimulation, MRI-compatible transcranial electrical stimulation, and steerable temporal-interference stimulation for deep-brain targeting without implants.</p>
       <span class="maintainer">Maintained by the Wager Lab · Shared on request</span>
     </div>
   </section>
@@ -54,8 +54,8 @@
       <div class="split">
         <div data-reveal>
           <span class="eyebrow">Overview</span>
-          <h2>Three modalities for causal neuroscience</h2>
-          <p class="prose" style="color:var(--text-soft)">Where imaging reveals correlation, stimulation tests causation. The Neurostimulation Lab brings together three complementary non-invasive techniques under one roof, so investigators can move from mapping a brain region to directly probing its role in behavior, cognition, and clinical states.</p>
+          <h2>Three modalities for brain–behavior research</h2>
+          <p class="prose" style="color:var(--text-soft)">The Neurostimulation Lab brings together three complementary non-invasive techniques under one roof, so investigators can move from mapping a brain region to directly probing its role in behavior, cognition, and clinical states.</p>
           <p class="prose" style="color:var(--text-soft)">Each system is designed to interoperate with the wider DBIC ecosystem — from MRI-based neuronavigation that targets stimulation to individual anatomy, to an MRI-compatible electrical-stimulation setup verified for use inside the 3T scanner.</p>
           <ul class="spec-list" style="margin-top:1.5rem;">
             <li><strong>TMS:</strong> MagVenture MagPro X100 with Localite MRI-based neuronavigation</li>
@@ -66,8 +66,8 @@
         </div>
         <div class="split-media" data-reveal data-reveal-delay="1">
           <figure>
-            <img src="images/neurostim-tms.jpg" alt="Transcranial magnetic stimulation session with a figure-8 coil positioned over a participant's head" />
-            <figcaption>Representative image. Neuronavigated TMS with a figure-8 coil positioned over an individually targeted cortical site.</figcaption>
+            <img src="images/neurostim-tms-session.jpg" alt="A TMS session in the Wager Lab: a seated participant with researchers positioning the coil over the scalp" />
+            <figcaption>A TMS session in the Neurostimulation Lab — researchers position the coil over an individually targeted cortical site.</figcaption>
           </figure>
         </div>
       </div>
@@ -80,15 +80,15 @@
       <div class="split reverse">
         <div class="split-media" data-reveal>
           <figure>
-            <img src="images/neurostim-tms.jpg" alt="Figure-8 TMS coil delivering a focal magnetic pulse over the scalp" />
-            <figcaption>Representative image. A fluid-cooled figure-8 coil supports extended, focal stimulation protocols.</figcaption>
+            <img src="images/neurostim-tms-navigator.jpg" alt="The Localite TMS Navigator screen showing a 3D reconstruction of a participant's head with fMRI-based targets" />
+            <figcaption>The Localite TMS Navigator neuronavigation screen — a 3D head reconstruction with fMRI-based targets guides coil placement.</figcaption>
           </figure>
         </div>
         <div data-reveal data-reveal-delay="1">
           <span class="eyebrow">Transcranial magnetic stimulation</span>
           <h2>MagVenture TMS with Localite neuronavigation</h2>
           <p class="prose" style="color:var(--text-soft)">A MagVenture MagPro X100 (230&nbsp;V) stimulator drives a Cool-B65 A/P fluid-cooled figure-8 coil, which supports both verum (active) and sham stimulation for blinded, controlled designs. Fluid cooling enables the sustained pulse trains needed for repetitive TMS protocols.</p>
-          <p class="prose" style="color:var(--text-soft)">Targeting is guided by the Localite TMS Navigator, an MRI-based neuronavigation system that co-registers each participant's structural scan to their head in real time. Paired with a Lyra tracking camera, it lets operators place and maintain the coil over an anatomically or functionally defined target with continuous visual feedback.</p>
+          <p class="prose" style="color:var(--text-soft)">Targeting is guided by the Localite TMS Navigator, an MRI-based neuronavigation system that co-registers each participant's structural scan to their head in real time. Paired with a tracking camera, it lets operators place and maintain the coil over an anatomically or functionally defined target with continuous visual feedback.</p>
           <div class="spec-table-wrap" style="margin-top:1.2rem;">
             <table class="spec-table">
               <thead><tr><th scope="col">Component</th><th scope="col">Details</th></tr></thead>
@@ -96,7 +96,7 @@
                 <tr><th scope="row">Stimulator</th><td>MagVenture MagPro X100 (230&nbsp;V)</td></tr>
                 <tr><th scope="row">Coil</th><td>Cool-B65 A/P fluid-cooled figure-8, verum &amp; sham</td></tr>
                 <tr><th scope="row">Neuronavigation</th><td>Localite TMS Navigator, MRI-based</td></tr>
-                <tr><th scope="row">Tracking</th><td>Lyra camera for real-time coil targeting</td></tr>
+                <tr><th scope="row">Targeting</th><td>Real-time optical tracking for continuous coil placement</td></tr>
               </tbody>
             </table>
           </div>
@@ -156,39 +156,60 @@
           <span class="eyebrow">In the scanner</span>
           <h2>MRI-compatible tES inside the 3T</h2>
           <p class="prose" style="color:var(--text-soft)">The DBIC operates an MRI-compatible Starstim 8 that can be used with a participant inside the scanner. The stimulator itself sits in the control room, connected to the head coil region through MR-filtered, shielded cables that carry current into the bore without compromising image quality or safety.</p>
-          <p class="prose" style="color:var(--text-soft)">Stimulation is delivered through SPONSTIM saline-sponge electrodes suited to the MRI environment. The full configuration has been verified as safe for in-scanner use, enabling concurrent stimulation-and-imaging designs.</p>
+          <p class="prose" style="color:var(--text-soft)">Stimulation is delivered through saline-sponge electrodes suited to the MRI environment. The full configuration has been verified as safe for in-scanner use, enabling designs that pair stimulation with functional imaging.</p>
           <ul class="spec-list" style="margin-top:1.5rem;">
             <li><strong>Stimulator location:</strong> control room, outside the magnet</li>
             <li><strong>Cabling:</strong> MR-filtered, shielded leads into the bore</li>
-            <li><strong>Electrodes:</strong> SPONSTIM saline-sponge pads</li>
+            <li><strong>Electrodes:</strong> saline-sponge pads for the MRI environment</li>
             <li><strong>Status:</strong> verified safe for use inside the 3T scanner</li>
           </ul>
         </div>
         <div class="split-media" data-reveal data-reveal-delay="1">
           <figure>
-            <img src="images/diagram-starstim-mri-setup.png" alt="Facilities diagram of the MRI-compatible Starstim setup showing the stimulator in the control room and shielded cabling into the scanner chamber" />
-            <figcaption>DBIC facilities diagram of the MRI-compatible Starstim 8 setup — the stimulator in the control room, with MR-filtered shielded cabling routed into the scanner chamber.</figcaption>
+            <img src="images/diagram-starstim-mri-setup.png" alt="Facilities diagram of the MRI-compatible Starstim setup showing the stimulator in the control room and shielded cabling into the scanner chamber" style="background:#fff;" />
+            <figcaption>DBIC facilities diagram of the MRI-compatible in-scanner Starstim 8 setup — the stimulator in the control room, with MR-filtered shielded cabling routed into the scanner chamber.</figcaption>
           </figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ tTIS ============ -->
+  <!-- ============ tES / tTIS SETUP GALLERY ============ -->
   <section class="section">
+    <div class="container">
+      <div class="narrow" style="margin-bottom:2.4rem;">
+        <span class="eyebrow" data-reveal>In the lab</span>
+        <h2 data-reveal data-reveal-delay="1">Setting up an electrical-stimulation session</h2>
+        <p class="lede" data-reveal data-reveal-delay="2">Preparing a tES/tTIS session means fitting a stimulation head cap, placing electrodes at the planned montage sites, and connecting the stimulator control units.</p>
+      </div>
+      <div class="gallery">
+        <figure data-reveal>
+          <img src="images/neurostim-ttis-setup.jpg" alt="A participant wearing a stimulation head cap connected to the tES/tTIS stimulator control units" />
+          <figcaption>A tES/tTIS session in progress — a participant in the stimulation head cap, connected to the stimulator control units.</figcaption>
+        </figure>
+        <figure data-reveal data-reveal-delay="1">
+          <img src="images/neurostim-ttis-headcap.jpg" alt="Close-up of electrodes being placed into the stimulation head cap" />
+          <figcaption>Close-up of electrodes being placed into the stimulation head cap at the planned montage sites.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ tTIS ============ -->
+  <section class="section section-alt">
     <div class="container">
       <div class="split reverse">
         <div class="split-media" data-reveal>
           <figure>
-            <img src="images/neurostim-ttis-diagram.jpg" alt="Concept diagram of temporal interference stimulation showing two kHz current pairs overlapping to form a low-frequency envelope at depth" />
-            <figcaption>Representative image. Concept diagram: two kHz-range current pairs interfere to create a focal low-frequency envelope at depth.</figcaption>
+            <img src="images/neurostim-ttis-modeling.jpg" alt="Electric-field modeling render on a 3D brain showing the targeted region for temporal-interference stimulation" />
+            <figcaption>Electric-field modeling for temporal-interference targeting.</figcaption>
           </figure>
         </div>
         <div data-reveal data-reveal-delay="1">
           <span class="eyebrow">Temporal interference</span>
           <h2>Deep, steerable stimulation without implants</h2>
           <p class="prose" style="color:var(--text-soft)">Transcranial temporal interference stimulation (tTIS) is an emerging technique for reaching deep brain structures non-invasively. The lab runs an 8-channel TI Solutions system as an early adopter of the approach.</p>
-          <p class="prose" style="color:var(--text-soft)">Rather than stimulating with a single frequency, tTIS applies two current pairs at slightly different kHz-range frequencies. Individually these are too fast to drive neurons, but where the fields overlap they interfere to produce a low-frequency envelope. By adjusting the currents, that envelope — and the region it modulates — can be steered to deep targets without surgical implants.</p>
+          <p class="prose" style="color:var(--text-soft)">Rather than stimulating with a single frequency, tTIS applies two current pairs at slightly different kHz-range frequencies. Individually these are too fast to drive neurons, but where the fields overlap they interfere to produce a low-frequency envelope. By adjusting the currents — informed by electric-field modeling of each participant's anatomy — that envelope and the region it modulates can be steered to deep targets without surgical implants.</p>
           <div class="callout" style="margin-top:1.4rem;"><strong>Why it matters:</strong> conventional electrical stimulation is strongest at the scalp. Temporal interference shifts the peak of neural drive to a focal, steerable region below the surface.</div>
         </div>
       </div>
@@ -228,15 +249,15 @@
       <div class="footer-grid">
         <div>
           <div class="footer-logos"><img src="images/dbic-logo-white-t.png" alt="Dartmouth Brain Imaging Center" /></div>
-          <p class="footer-about">Shared research infrastructure of the Dartmouth Brain Imaging Center and the Department of Psychological &amp; Brain Sciences, Moore Hall, Hanover, NH.</p>
+          <p class="footer-about">Shared research infrastructure of the Dartmouth Brain Imaging Center (DBIC) and the Department of Psychological and Brain Sciences, with the Cognitive Science Program — Moore Hall, Hanover, NH.</p>
         </div>
         <div>
           <h4>Resources</h4>
           <ul class="footer-links">
             <li><a href="mri.html">fMRI Scanner</a></li>
-            <li><a href="pipeline.html">Data Pipeline</a></li>
-            <li><a href="computing.html">Computing &amp; Storage</a></li>
             <li><a href="fnirs.html">Dual fNIRS</a></li>
+            <li><a href="computing.html">Computing &amp; Storage</a></li>
+            <li><a href="con.html">Open Neuroscience</a></li>
           </ul>
         </div>
         <div>
@@ -245,12 +266,12 @@
             <li><a href="eeg.html">EEG Lab</a></li>
             <li><a href="vr.html">VR Lab</a></li>
             <li><a href="neurostim.html">Neurostimulation</a></li>
-            <li><a href="pain.html">Pain &amp; Psychophysiology</a></li>
+            <li><a href="psychophys.html">Psychophysiology</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span data-year>2026</span> Dartmouth Brain Imaging Center · Department of Psychological &amp; Brain Sciences</span>
+        <span>© <span data-year>2026</span> Dartmouth Brain Imaging Center · Department of Psychological and Brain Sciences</span>
         <span>Contact: <a href="mailto:courtney.rogers@dartmouth.edu">courtney.rogers@dartmouth.edu</a></span>
       </div>
     </div>

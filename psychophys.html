@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pain &amp; Psychophysiology · PBS &amp; DBIC Shared Resources</title>
-  <meta name="description" content="The Human Psychophysiology &amp; Neuroimaging Laboratory — dyadic BIOPAC MP160 physiology, Medoc TSA2 and QSTlabs thermal quantitative sensory testing, conditioned pain modulation, and video-based facial/movement decoding." />
+  <title>Psychophysiology · PBS &amp; DBIC Shared Resources</title>
+  <meta name="description" content="The Human Psychophysiology &amp; Neuroimaging Laboratory — a Wager Lab (CANlab) resource with dyadic BIOPAC MP160 physiology, FLIR thermal imaging, Medoc TSA2 and QSTlabs thermal quantitative sensory testing, conditioned pain modulation, and video-based facial/movement decoding." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="images/dbic-logo-green-t.png" />
+  <link rel="icon" href="images/dartmouth-d.png" />
 </head>
 <body>
 
@@ -17,20 +17,20 @@
   <header class="site-header" data-theme="solid" data-header>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Home">
-        <img src="images/dbic-logo-green-t.png" alt="Dartmouth Brain Imaging Center" />
+        <img class="brand-dpine" src="images/dartmouth-d.png" alt="Dartmouth" />
         <span class="brand-text">Shared Resources</span>
       </a>
       <button class="nav-toggle" data-nav-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="nav" data-nav aria-label="Primary">
         <a class="nav-link" href="index.html">Home</a>
         <a class="nav-link" href="mri.html">fMRI</a>
-        <a class="nav-link" href="pipeline.html">Pipeline</a>
-        <a class="nav-link" href="computing.html">Computing</a>
         <a class="nav-link" href="fnirs.html">fNIRS</a>
         <a class="nav-link" href="eeg.html">EEG</a>
         <a class="nav-link" href="vr.html">VR</a>
         <a class="nav-link" href="neurostim.html">Neurostim</a>
-        <a class="nav-link active" href="pain.html">Pain</a>
+        <a class="nav-link active" href="psychophys.html">Psychophys</a>
+        <a class="nav-link" href="con.html">Open Neuro</a>
+        <a class="nav-link" href="computing.html">Computing</a>
       </nav>
     </div>
   </header>
@@ -38,11 +38,11 @@
   <!-- ============ PAGE HERO ============ -->
   <section class="page-hero">
     <div class="container">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Pain &amp; Psychophysiology</nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Psychophysiology</nav>
       <span class="kicker">Human Psychophysiology &amp; Neuroimaging Laboratory</span>
-      <h1>Pain &amp; Psychophysiology</h1>
+      <h1>Human Psychophysiology Laboratory</h1>
       <p class="lede">Three dedicated testing rooms for measuring the body's response to pain, emotion, and social interaction — combining multi-participant autonomic recording, thermal quantitative sensory testing, and video-based behavioral decoding.</p>
-      <span class="maintainer">Human Psychophysiology Lab · DBIC-associated</span>
+      <span class="maintainer">Wager Lab · Cognitive and Affective Neuroscience Laboratory · Shared on request</span>
     </div>
   </section>
 
@@ -59,6 +59,7 @@
             <li><strong>Testing rooms:</strong> three dedicated spaces, EM-shielded &amp; soundproofed</li>
             <li><strong>Autonomic recording:</strong> BIOPAC MP160 — three stations, up to 3 participants at once</li>
             <li><strong>Somatosensory:</strong> Medoc TSA2 &amp; QSTlabs thermal systems, plus pressure and pinprick devices</li>
+            <li><strong>Thermal imaging:</strong> FLIR thermal camera for non-contact facial/skin temperature measurement</li>
             <li><strong>Behavioral:</strong> video capture for facial &amp; movement decoding</li>
           </ul>
         </div>
@@ -102,11 +103,16 @@
           <p>Trans-radial electrical bioimpedance velocimetry for continuous cardiovascular dynamics.</p>
         </div>
         <div class="feature" data-reveal data-reveal-delay="1">
+          <div class="icon" aria-hidden="true">🌡️</div>
+          <h4>Thermal imaging</h4>
+          <p>A FLIR thermal camera captures facial and skin temperature without contact, adding a non-invasive autonomic channel.</p>
+        </div>
+        <div class="feature" data-reveal data-reveal-delay="2">
           <div class="icon" aria-hidden="true">👥</div>
           <h4>Up to 3 participants</h4>
           <p>Three MP160 stations record multiple people simultaneously for interpersonal-interaction studies.</p>
         </div>
-        <div class="feature" data-reveal data-reveal-delay="2">
+        <div class="feature" data-reveal>
           <div class="icon" aria-hidden="true">🔗</div>
           <h4>Synchronized acquisition</h4>
           <p>All channels time-locked for cross-person and cross-system analysis.</p>
@@ -132,6 +138,7 @@
           <ul class="spec-list" style="margin-top:1.5rem;">
             <li><strong>Physiology core:</strong> BIOPAC MP160 acquisition units</li>
             <li><strong>Channels:</strong> EDA, PPG, ECG, respiration, TREV</li>
+            <li><strong>Thermal imaging:</strong> FLIR non-contact facial/skin temperature</li>
             <li><strong>Aligns with:</strong> Prisma MRI, Medoc thermal stimulation, EyeLink gaze</li>
           </ul>
         </div>
@@ -194,7 +201,7 @@
         <div class="feature" data-reveal>
           <div class="icon" aria-hidden="true">🧢</div>
           <h4>Rapid-setup EEG</h4>
-          <p>Four 20-channel wet-electrode systems (Wavimed) for fast-mounting EEG in dyadic and pain studies.</p>
+          <p>Four 20-channel wet-electrode systems for fast-mounting EEG in dyadic and pain studies.</p>
         </div>
         <div class="feature" data-reveal data-reveal-delay="1">
           <div class="icon" aria-hidden="true">⏱️</div>
@@ -215,12 +222,12 @@
     <div class="container">
       <div class="narrow" style="margin-bottom:2.2rem;">
         <span class="eyebrow" data-reveal>Access</span>
-        <h2 data-reveal data-reveal-delay="1">Using the psychophysiology lab</h2>
-        <p class="lede" data-reveal data-reveal-delay="2">The Human Psychophysiology &amp; Neuroimaging Laboratory is DBIC-associated. Researchers interested in dyadic physiology, quantitative sensory testing, or pain paradigms are encouraged to reach out to discuss study design, scheduling, and equipment availability.</p>
+        <h2 data-reveal data-reveal-delay="1">Part of the CANlab</h2>
+        <p class="lede" data-reveal data-reveal-delay="2">The Human Psychophysiology &amp; Neuroimaging Laboratory is part of Tor Wager's Cognitive and Affective Neuroscience Laboratory (CANlab). Lab equipment and facilities are shared on request — researchers interested in dyadic physiology, quantitative sensory testing, or pain paradigms are encouraged to reach out to discuss study design, scheduling, and equipment availability.</p>
       </div>
-      <div class="callout" data-reveal><strong>Contact:</strong> DBIC · <a href="mailto:courtney.rogers@dartmouth.edu">courtney.rogers@dartmouth.edu</a> · Moore Hall, Hanover, NH. Specific equipment configurations and protocols to be confirmed with lab staff.</div>
+      <div class="callout" data-reveal><strong>CANlab:</strong> <a href="https://sites.dartmouth.edu/canlab" target="_blank" rel="noopener">sites.dartmouth.edu/canlab</a> · Moore Hall, Hanover, NH. Access is shared on request; specific equipment configurations and protocols to be confirmed with lab staff.</div>
       <div style="margin-top:1.6rem;" data-reveal>
-        <a class="btn btn-primary btn-arrow" href="mailto:courtney.rogers@dartmouth.edu">Get in touch</a>
+        <a class="btn btn-primary btn-arrow" href="https://sites.dartmouth.edu/canlab" target="_blank" rel="noopener">Visit the CANlab</a>
       </div>
     </div>
   </section>
@@ -231,15 +238,15 @@
       <div class="footer-grid">
         <div>
           <div class="footer-logos"><img src="images/dbic-logo-white-t.png" alt="Dartmouth Brain Imaging Center" /></div>
-          <p class="footer-about">Shared research infrastructure of the Dartmouth Brain Imaging Center and the Department of Psychological &amp; Brain Sciences, Moore Hall, Hanover, NH.</p>
+          <p class="footer-about">Shared research infrastructure of the Dartmouth Brain Imaging Center (DBIC) and the Department of Psychological and Brain Sciences, with the Cognitive Science Program — Moore Hall, Hanover, NH.</p>
         </div>
         <div>
           <h4>Resources</h4>
           <ul class="footer-links">
             <li><a href="mri.html">fMRI Scanner</a></li>
-            <li><a href="pipeline.html">Data Pipeline</a></li>
-            <li><a href="computing.html">Computing &amp; Storage</a></li>
             <li><a href="fnirs.html">Dual fNIRS</a></li>
+            <li><a href="computing.html">Computing &amp; Storage</a></li>
+            <li><a href="con.html">Open Neuroscience</a></li>
           </ul>
         </div>
         <div>
@@ -248,12 +255,12 @@
             <li><a href="eeg.html">EEG Lab</a></li>
             <li><a href="vr.html">VR Lab</a></li>
             <li><a href="neurostim.html">Neurostimulation</a></li>
-            <li><a href="pain.html">Pain &amp; Psychophysiology</a></li>
+            <li><a href="psychophys.html">Psychophysiology</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span data-year>2026</span> Dartmouth Brain Imaging Center · Department of Psychological &amp; Brain Sciences</span>
+        <span>© <span data-year>2026</span> Dartmouth Brain Imaging Center · Department of Psychological and Brain Sciences</span>
         <span>Contact: <a href="mailto:courtney.rogers@dartmouth.edu">courtney.rogers@dartmouth.edu</a></span>
       </div>
     </div>

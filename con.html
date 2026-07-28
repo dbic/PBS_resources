@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Center for Open Neuroscience · PBS &amp; DBIC Shared Resources</title>
+  <meta name="description" content="The Center for Open Neuroscience (CON) at Dartmouth — open software, platforms, data, and methods for reproducible, collaborative neuroscience. Directed by Prof. Yaroslav Halchenko." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="images/dartmouth-d.png" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-theme="solid" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-dpine" src="images/dartmouth-d.png" alt="Dartmouth" />
+        <span class="brand-text">Shared Resources</span>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav" data-nav aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="mri.html">fMRI</a>
+        <a class="nav-link" href="fnirs.html">fNIRS</a>
+        <a class="nav-link" href="eeg.html">EEG</a>
+        <a class="nav-link" href="vr.html">VR</a>
+        <a class="nav-link" href="neurostim.html">Neurostim</a>
+        <a class="nav-link" href="psychophys.html">Psychophys</a>
+        <a class="nav-link active" href="con.html">Open Neuro</a>
+        <a class="nav-link" href="computing.html">Computing</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero has-photo">
+    <img class="photo-bg" src="images/diagram-dbic-pipeline.png" alt="" aria-hidden="true" />
+    <div class="photo-bg-overlay" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Open Neuroscience</nav>
+      <span class="kicker">Center for Open Neuroscience</span>
+      <h1>Open Neuroscience</h1>
+      <p class="lede">Open software frameworks, platforms, data, and methods for neuroscience and beyond — building tools that make research more reproducible, collaborative, and accessible.</p>
+      <span class="maintainer">Directed by Prof. Yaroslav (Yarik) Halchenko · Dartmouth</span>
+    </div>
+  </section>
+
+  <!-- ============ OVERVIEW ============ -->
+  <section class="section">
+    <div class="container narrow">
+      <span class="eyebrow" data-reveal>The center</span>
+      <h2 data-reveal data-reveal-delay="1">Making neuroscience a better science</h2>
+      <p class="prose" data-reveal data-reveal-delay="2" style="color:var(--text-soft)">The Center for Open Neuroscience (CON) provides open software frameworks, platforms, data, and methodologies for neuroscience and beyond. Its mission is to make neuroscience research more reproducible, collaborative, and accessible — in short, to make neuroscience a better science.</p>
+      <p class="prose" data-reveal data-reveal-delay="2" style="color:var(--text-soft)">CON's founding director is Yaroslav (Yarik) O. Halchenko, Research Professor of Psychological and Brain Sciences and Adjunct Professor of Computer Science at Dartmouth, and a Debian Developer. James V. Haxby serves as co-director.</p>
+      <div class="callout" data-reveal><strong>Leadership:</strong> Founding Director Yaroslav (Yarik) O. Halchenko · Co-Director James V. Haxby.</div>
+    </div>
+  </section>
+
+  <!-- ============ OPEN-SOURCE PROJECTS ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="narrow" style="margin-bottom:2.4rem;">
+        <span class="eyebrow" data-reveal>What we build</span>
+        <h2 data-reveal data-reveal-delay="1">Open-source projects &amp; platforms</h2>
+        <p class="lede" data-reveal data-reveal-delay="2">CON develops and stewards a broad ecosystem of open tools for managing, sharing, converting, and analyzing neuroscience data.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature" data-reveal>
+          <div class="icon" aria-hidden="true">🗃️</div>
+          <h4>DataLad</h4>
+          <p>A data management platform built on Git and git-annex for sharing and versioning data.</p>
+        </div>
+        <div class="feature" data-reveal data-reveal-delay="1">
+          <div class="icon" aria-hidden="true">📡</div>
+          <h4>DANDI</h4>
+          <p>Distributed Archives for Neurophysiology Data Integration — publish, share, and process neurophysiology data.</p>
+        </div>
+        <div class="feature" data-reveal data-reveal-delay="2">
+          <div class="icon" aria-hidden="true">🐧</div>
+          <h4>NeuroDebian</h4>
+          <p>A turnkey research software platform for the neuroscience research process.</p>
+        </div>
+        <div class="feature" data-reveal>
+          <div class="icon" aria-hidden="true">🧠</div>
+          <h4>PyMVPA</h4>
+          <p>A Python framework for multivariate pattern analysis and neural decoding.</p>
+        </div>
+        <div class="feature" data-reveal data-reveal-delay="1">
+          <div class="icon" aria-hidden="true">🔄</div>
+          <h4>HeuDiConv</h4>
+          <p>A flexible DICOM converter that organizes brain imaging data into structured layouts.</p>
+        </div>
+        <div class="feature" data-reveal data-reveal-delay="2">
+          <div class="icon" aria-hidden="true">📐</div>
+          <h4>ReproIn</h4>
+          <p>A HeuDiConv-based setup for turnkey automatic BIDS conversion of collected MR data.</p>
+        </div>
+        <div class="feature" data-reveal>
+          <div class="icon" aria-hidden="true">📖</div>
+          <h4>DueCredit</h4>
+          <p>Improves citation and referencing of scientific software and methods.</p>
+        </div>
+        <div class="feature" data-reveal data-reveal-delay="1">
+          <div class="icon" aria-hidden="true">🔁</div>
+          <h4>ReproMan</h4>
+          <p>Enables reproducible computation by collecting provenance on the components used.</p>
+        </div>
+        <div class="feature" data-reveal data-reveal-delay="2">
+          <div class="icon" aria-hidden="true">🌐</div>
+          <h4>OpenNeuro</h4>
+          <p>A long-standing BRAIN Initiative archive for neuroimaging data.</p>
+        </div>
+        <div class="feature" data-reveal>
+          <div class="icon" aria-hidden="true">✨</div>
+          <h4>EMBER</h4>
+          <p>Ecosystem for Multi-modal Brain-behavior Experimentation and Research — a BRAIN Initiative archive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TIES TO DBIC / LINKS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div data-reveal>
+          <span class="eyebrow">Connected to DBIC</span>
+          <h2>Open tools, reproducible data</h2>
+          <p class="prose" style="color:var(--text-soft)">CON's work is woven directly into the Dartmouth Brain Imaging Center's reproducible data pipeline. Tools such as BIDS conversion and DataLad versioning underpin how every study collected at DBIC is organized, shared, and preserved — turning open-source software into everyday research infrastructure.</p>
+          <div style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap;">
+            <a class="btn btn-primary btn-arrow" href="https://centerforopenneuroscience.org" target="_blank" rel="noopener">Visit the center</a>
+            <a class="btn btn-outline btn-arrow" href="pipeline.html">Explore the DBIC pipeline</a>
+          </div>
+        </div>
+        <div class="split-media" data-reveal data-reveal-delay="1">
+          <figure>
+            <img src="images/diagram-dbic-pipeline.png" alt="DBIC BIDS/DataLad reproducible data pipeline diagram" style="background:#fff;" />
+            <figcaption>The BIDS/DataLad reproducible data pipeline that connects CON tooling to DBIC.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logos"><img src="images/dbic-logo-white-t.png" alt="Dartmouth Brain Imaging Center" /></div>
+          <p class="footer-about">Shared research infrastructure of the Dartmouth Brain Imaging Center (DBIC) and the Department of Psychological and Brain Sciences, with the Cognitive Science Program — Moore Hall, Hanover, NH.</p>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul class="footer-links">
+            <li><a href="mri.html">fMRI Scanner</a></li>
+            <li><a href="fnirs.html">Dual fNIRS</a></li>
+            <li><a href="computing.html">Computing &amp; Storage</a></li>
+            <li><a href="con.html">Open Neuroscience</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>More labs</h4>
+          <ul class="footer-links">
+            <li><a href="eeg.html">EEG Lab</a></li>
+            <li><a href="vr.html">VR Lab</a></li>
+            <li><a href="neurostim.html">Neurostimulation</a></li>
+            <li><a href="psychophys.html">Psychophysiology</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Dartmouth Brain Imaging Center · Department of Psychological and Brain Sciences</span>
+        <span>Contact: <a href="mailto:courtney.rogers@dartmouth.edu">courtney.rogers@dartmouth.edu</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -11,13 +11,14 @@ Sciences (PBS). Sponsored by *Breaking the Neural Code at Dartmouth*.
 |------|----------|---------------|
 | `index.html` | Landing / overview | — |
 | `mri.html` | 3T fMRI scanner (Siemens Prisma) | DBIC |
-| `pipeline.html` | Data processing pipeline (BIDS / fMRIPrep / MRIQC / CANlab) | DBIC + Research Computing |
-| `computing.html` | Research Computing & storage (DartFS, Discovery, H200 GPUs) | Research Computing + DBIC |
-| `fnirs.html` | Dual TD-fNIRS (Kernel Flow2) | Chang Lab + DBIC |
-| `eeg.html` | Shared high-density EEG lab | Stoermer Lab |
+| `pipeline.html` | Data processing pipeline (BIDS / fMRIPrep / MRIQC / CANlab) — presented under fMRI | DBIC + Research Computing |
+| `fnirs.html` | Dual TD-fNIRS (Kernel Flow2), in the Consortium for Interacting Minds | Chang Lab + DBIC |
+| `eeg.html` | Shared high-density EEG lab | Störmer Lab |
 | `vr.html` | Shared VR lab | Robertson Lab |
 | `neurostim.html` | Neurostimulation (TMS / tES / tTIS) | Wager Lab |
-| `pain.html` | Pain & psychophysiology | DBIC-associated |
+| `psychophys.html` | Human psychophysiology laboratory | Wager Lab (CANlab) |
+| `con.html` | Center for Open Neuroscience | Y. Halchenko |
+| `computing.html` | Research Computing & storage (DartFS, Discovery, H200 GPUs) | Research Computing + DBIC |
 
 ## Structure
 ```

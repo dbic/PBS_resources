@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="images/dbic-logo-green-t.png" />
+  <link rel="icon" href="images/dartmouth-d.png" />
 </head>
 <body>
 
@@ -17,20 +17,20 @@
   <header class="site-header" data-theme="solid" data-header>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Home">
-        <img src="images/dbic-logo-green-t.png" alt="Dartmouth Brain Imaging Center" />
+        <img class="brand-dpine" src="images/dartmouth-d.png" alt="Dartmouth" />
         <span class="brand-text">Shared Resources</span>
       </a>
       <button class="nav-toggle" data-nav-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="nav" data-nav aria-label="Primary">
         <a class="nav-link" href="index.html">Home</a>
         <a class="nav-link active" href="mri.html">fMRI</a>
-        <a class="nav-link" href="pipeline.html">Pipeline</a>
-        <a class="nav-link" href="computing.html">Computing</a>
         <a class="nav-link" href="fnirs.html">fNIRS</a>
         <a class="nav-link" href="eeg.html">EEG</a>
         <a class="nav-link" href="vr.html">VR</a>
         <a class="nav-link" href="neurostim.html">Neurostim</a>
-        <a class="nav-link" href="pain.html">Pain</a>
+        <a class="nav-link" href="psychophys.html">Psychophys</a>
+        <a class="nav-link" href="con.html">Open Neuro</a>
+        <a class="nav-link" href="computing.html">Computing</a>
       </nav>
     </div>
   </header>
@@ -41,10 +41,10 @@
     <div class="photo-bg-overlay" aria-hidden="true"></div>
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; fMRI Scanner</nav>
-      <span class="kicker">Dartmouth Brain Imaging Center</span>
+      <span class="kicker">Dartmouth Brain Imaging Center (DBIC)</span>
       <h1>The 3T fMRI Scanner</h1>
-      <p class="lede">A state-of-the-art Siemens MAGNETOM Prisma 3&nbsp;Tesla whole-body MRI system — the imaging workhorse at the heart of Moore Hall, supporting research across the Dartmouth community.</p>
-      <span class="maintainer">Directed by Prof. Tor Wager · Open to Dartmouth &amp; external researchers</span>
+      <p class="lede">State-of-the-art functional neuroimaging on a Siemens MAGNETOM Prisma 3&nbsp;Tesla whole-body MRI system, supporting research across the Dartmouth community.</p>
+      <span class="maintainer">Dartmouth Brain Imaging Center · Directed by Prof. Tor Wager · Open to Dartmouth &amp; external researchers</span>
     </div>
   </section>
 
@@ -206,6 +206,26 @@
     </div>
   </section>
 
+  <!-- ============ DATA PIPELINE ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="split reverse">
+        <div class="split-media" data-reveal>
+          <figure>
+            <img src="images/diagram-dbic-pipeline.png" alt="DBIC automated data processing pipeline" style="background:#fff;" />
+            <figcaption>From scanner console to connectome: the DBIC automated pipeline.</figcaption>
+          </figure>
+        </div>
+        <div data-reveal data-reveal-delay="1">
+          <span class="eyebrow">Data processing</span>
+          <h2>An automated analysis pipeline</h2>
+          <p class="prose" style="color:var(--text-soft)">Every study collected at DBIC flows through a standardized, automated pipeline — BIDS conversion and DataLad versioning, preprocessing with fMRIPrep and FreeSurfer, automated quality control with MRIQC, and advanced analysis with CANlab tools. It interoperates with more than 50 BIDS apps.</p>
+          <a class="btn btn-outline btn-arrow" href="pipeline.html" style="margin-top:.6rem;">Explore the pipeline</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ HISTORY / STAFF ============ -->
   <section class="section">
     <div class="container narrow">
@@ -222,15 +242,15 @@
       <div class="footer-grid">
         <div>
           <div class="footer-logos"><img src="images/dbic-logo-white-t.png" alt="Dartmouth Brain Imaging Center" /></div>
-          <p class="footer-about">Shared research infrastructure of the Dartmouth Brain Imaging Center and the Department of Psychological &amp; Brain Sciences, Moore Hall, Hanover, NH.</p>
+          <p class="footer-about">Shared research infrastructure of the Dartmouth Brain Imaging Center (DBIC) and the Department of Psychological and Brain Sciences, with the Cognitive Science Program — Moore Hall, Hanover, NH.</p>
         </div>
         <div>
           <h4>Resources</h4>
           <ul class="footer-links">
             <li><a href="mri.html">fMRI Scanner</a></li>
-            <li><a href="pipeline.html">Data Pipeline</a></li>
-            <li><a href="computing.html">Computing &amp; Storage</a></li>
             <li><a href="fnirs.html">Dual fNIRS</a></li>
+            <li><a href="computing.html">Computing &amp; Storage</a></li>
+            <li><a href="con.html">Open Neuroscience</a></li>
           </ul>
         </div>
         <div>
@@ -239,12 +259,12 @@
             <li><a href="eeg.html">EEG Lab</a></li>
             <li><a href="vr.html">VR Lab</a></li>
             <li><a href="neurostim.html">Neurostimulation</a></li>
-            <li><a href="pain.html">Pain &amp; Psychophysiology</a></li>
+            <li><a href="psychophys.html">Psychophysiology</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span data-year>2026</span> Dartmouth Brain Imaging Center · Department of Psychological &amp; Brain Sciences</span>
+        <span>© <span data-year>2026</span> Dartmouth Brain Imaging Center · Department of Psychological and Brain Sciences</span>
         <span>Contact: <a href="mailto:courtney.rogers@dartmouth.edu">courtney.rogers@dartmouth.edu</a></span>
       </div>
     </div>

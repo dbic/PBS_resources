@@ -7,3 +7,11 @@ CANlab_logo_white.pdf
 
 # OS cruft
 .DS_Store
+
+# Raw source assets (large originals; site ships optimized copies in images/)
+images/Brain_figure_ideas.pptx
+images/TMS1.jpeg
+images/TMS2.jpeg
+images/tTIS_canlab.jpg
+images/NEURALCODE_tTISheadcap.JPG
+images/tTIS_modeling.png

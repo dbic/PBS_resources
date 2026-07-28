@@ -16,14 +16,15 @@
     window.matchMedia &&
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Refined palette — cool slate nodes, luminous Dartmouth-emerald accents.
+  // Light-theme palette — subtle gray neural lines on white, with a gentle
+  // Dartmouth-green response near the pointer.
   const COLORS = {
     node:  [148, 163, 184], // slate-400
-    node2: [203, 213, 225], // slate-300 (brighter minority)
+    node2: [120, 134, 156], // slate (darker minority, for depth on white)
     line:  [148, 163, 184], // slate links
-    // Accent for synapses/nodes lit near the pointer — emerald, not red.
-    spark: [52, 211, 153],  // emerald-400
-    glow:  [16, 185, 129],  // emerald-500 (soft focus glow)
+    // Accent for synapses/nodes lit near the pointer — restrained Dartmouth green.
+    spark: [0, 105, 62],    // Dartmouth green
+    glow:  [0, 105, 62],    // green, used at very low opacity
   };
 
   let W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
@@ -101,7 +102,7 @@
         const d2 = dx * dx + dy * dy;
         if (d2 > LINK_DIST * LINK_DIST) continue;
         const d = Math.sqrt(d2);
-        let alpha = (1 - d / LINK_DIST) * 0.28;
+        let alpha = (1 - d / LINK_DIST) * 0.22;
 
         let lit = 0;
         if (pointer.active) {
@@ -109,7 +110,7 @@
           const pd = Math.hypot(pointer.x - mx, pointer.y - my);
           if (pd < POINTER_REACH) {
             lit = 1 - pd / POINTER_REACH;
-            alpha += lit * 0.45;
+            alpha += lit * 0.3;
           }
         }
         ctx.strokeStyle = lit > 0.4 ? rgba(COLORS.spark, alpha) : rgba(COLORS.line, alpha);
