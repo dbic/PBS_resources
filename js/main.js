@@ -52,6 +52,28 @@
         { threshold: 0.14, rootMargin: "0px 0px -8% 0px" }
       );
       revealEls.forEach((el) => io.observe(el));
+
+      /* Safety net: a fast scroll or anchor jump can move an element fully
+         through the viewport between IntersectionObserver samples, leaving it
+         stuck hidden. Reveal anything whose top has passed 92% of the viewport. */
+      let revTicking = false;
+      function revealPassed() {
+        const vh = window.innerHeight;
+        revealEls.forEach((el) => {
+          if (!el.classList.contains("is-visible") &&
+              el.getBoundingClientRect().top < vh * 0.92) {
+            el.classList.add("is-visible");
+            io.unobserve(el);
+          }
+        });
+        revTicking = false;
+      }
+      window.addEventListener("scroll", () => {
+        if (!revTicking) { revTicking = true; requestAnimationFrame(revealPassed); }
+      }, { passive: true });
+      // Reveal anything already above the fold immediately (don't wait on the
+      // observer's first async callback — keeps the hero from flashing hidden).
+      requestAnimationFrame(revealPassed);
     }
   }
 

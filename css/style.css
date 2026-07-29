@@ -162,8 +162,8 @@ p { margin: 0 0 1.1em; }
 #constellation { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; }
 .hero-inner { position: relative; z-index: 3; }
 .hero-grid {
-  display: grid; grid-template-columns: auto minmax(0,1fr) minmax(230px, 300px);
-  gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;
+  display: grid; grid-template-columns: auto minmax(0,1fr) clamp(140px, 15vw, 188px);
+  gap: clamp(1.4rem, 3vw, 2.6rem); align-items: center;
   padding-block: clamp(2.6rem, 6vw, 5rem);
   min-height: calc(100svh - 73px);
 }
@@ -171,13 +171,14 @@ p { margin: 0 0 1.1em; }
 .hero-brandcol { display: flex; flex-direction: column; align-items: flex-start; gap: 1.7rem; width: clamp(140px, 15vw, 195px); }
 .hero-brandcol .dbic-logo { width: 100%; height: auto; }
 .hero-brandcol .nc-logo { width: 90%; height: auto; }
-/* middle copy */
-.hero-copy { max-width: 42ch; }
-.hero-copy h1 { max-width: 15ch; }
-.hero-lede { font-size: clamp(1.05rem, 1.7vw, 1.28rem); color: var(--text-soft); max-width: 46ch; margin-bottom: 1.8rem; }
+/* middle copy (a bit wider) */
+.hero-copy { max-width: 52ch; }
+.hero-copy h1 { max-width: 17ch; }
+.hero-lede { font-size: clamp(1.05rem, 1.7vw, 1.28rem); color: var(--text-soft); max-width: 50ch; margin-bottom: 1.8rem; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: .9rem; }
-/* right montage */
-.hero-montage { position: relative; align-self: stretch; height: min(80vh, 660px); overflow: hidden;
+/* right montage — smaller, flush to the right edge, subtler */
+.hero-montage { position: relative; align-self: stretch; height: min(78vh, 640px); overflow: hidden; opacity: .82;
+  margin-right: calc(-1 * clamp(1.1rem, 4vw, 2.5rem));
   -webkit-mask-image: linear-gradient(180deg, transparent, #000 11%, #000 89%, transparent);
           mask-image: linear-gradient(180deg, transparent, #000 11%, #000 89%, transparent); }
 .montage-track { display: flex; flex-direction: column; gap: 1rem; animation: montageScroll 46s linear infinite; will-change: transform; }
@@ -209,6 +210,9 @@ p { margin: 0 0 1.1em; }
 .page-hero .lede { color: rgba(233,242,238,.88); }
 .page-hero .maintainer { display:inline-flex; align-items:center; gap:.5rem; margin-top:1rem;
   background: rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18); padding:.4rem .9rem; border-radius:999px; font-size:.86rem; color:#eafaf3; }
+/* Lab links inside the maintainer pill must be legible on the dark banner */
+.page-hero .maintainer a { color: #fff; text-decoration: underline; text-underline-offset: 2px; text-decoration-color: rgba(255,255,255,.5); }
+.page-hero .maintainer a:hover { color: var(--emerald-lite); text-decoration-color: var(--emerald-lite); }
 
 /* Breadcrumb */
 .breadcrumb { font-size: .85rem; color: rgba(255,255,255,.7); margin-bottom: 1rem; }
@@ -321,6 +325,19 @@ p { margin: 0 0 1.1em; }
 .footer-logos img { height:40px; width:auto; }
 .footer-about { font-size:.92rem; max-width:42ch; }
 .footer-bottom { border-top:1px solid rgba(255,255,255,.1); padding-top:1.4rem; display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; font-size:.82rem; color:rgba(233,242,238,.5); }
+
+/* ---------- Parallax reveal ----------
+   A .reveal-bg element (a page-hero banner or a dark band) sticks to the top and
+   stays stationary while the opaque sections below scroll up and gradually cover it.
+   Requires the covering sections to be opaque and stacked above (z-index:1). */
+.section, .section-alt, .section-dark, .cta-band, .site-footer { position: relative; z-index: 1; }
+/* Covering sections must be opaque so the sticky background can't show through.
+   Exclude alt/dark, which carry their own (opaque) backgrounds. */
+.section:not(.section-alt):not(.section-dark) { background: var(--bg); }
+.reveal-bg { position: sticky !important; top: 0; z-index: 0 !important; }
+/* A reveal-bg element is the stationary background — it must sit behind, never in the z:1 layer. */
+.section-dark.reveal-bg { z-index: 0 !important; }
+@media (prefers-reduced-motion: reduce) { .reveal-bg { position: relative !important; } }
 
 /* ---------- Reveal animation ---------- */
 [data-reveal] { opacity: 0; transform: translateY(26px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
